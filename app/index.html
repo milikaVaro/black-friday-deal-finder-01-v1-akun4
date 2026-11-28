@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <p class="brand"><a href="#/">🐾 DealHound</a></p>
+  <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand — with an honest verdict on each one.</p>
+</header>
+<section class="controls" aria-label="Find a deal">
+  <label>Search <input id="search" type="search" placeholder="Try “AirPods” or “TV”…"></label>
+  <label>Category <select id="category"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>At least <select id="discount">
+    <option value="0">any discount</option>
+    <option value="20">20% off</option>
+    <option value="30">30% off</option>
+    <option value="40">40% off</option>
+    <option value="50">50% off</option>
+  </select></label>
+  <label>Sort by <select id="sort">
+    <option value="verdict">Best verdict first</option>
+    <option value="pct">Biggest % off</option>
+    <option value="saved">Biggest $ saving</option>
+    <option value="price">Lowest price</option>
+  </select></label>
+</section>
+<p id="count" class="count"></p>
+<main id="app"></main>
+<footer>
+  <p>Every price on this page was read by the finder’s maker in a deals roundup that names the store — The Shortcut, TradingView / Benzinga, or beebulletin — on 28 Nov 2026. A deal’s link goes to that store. Prices move; check the store before you buy.</p>
+  <p>Verdicts: <strong>TRUE LOW</strong> — the lowest price reported anywhere this weekend. <strong>STRONG DEAL</strong> — a deep cut on a current product. <strong>ROUTINE SALE</strong> — a small or common discount, not a standout.</p>
+</footer>
+</body>
+</html>
